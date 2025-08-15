@@ -1,4 +1,5 @@
 # ONES Wiki MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/brianxiadong/ones-wiki-mcp-server)](https://archestra.ai/mcp-catalog/brianxiadong__ones-wiki-mcp-server)
 
 A Spring AI MCP-based service for retrieving ONES Wiki content and converting it to AI-friendly text format.
 

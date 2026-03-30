@@ -10,6 +10,10 @@ A Spring AI MCP-based service for retrieving ONES Wiki content and converting it
 - 🤖 AI-friendly text output format
 - ⚙️ Configuration via properties file or command line arguments
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/brianxiadong-ones-wiki-mcp-server).
+
 ## Prerequisites
 
 - Java 17 or higher
